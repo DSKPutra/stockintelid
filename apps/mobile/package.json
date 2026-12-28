@@ -27,6 +27,6 @@
   "devDependencies": {
     "@babel/core": "^7.20.0",
     "@types/react": "~18.2.45",
-    "typescript": "^5.7.2"
+    "typescript": "^7.1.2"
   }
 }
