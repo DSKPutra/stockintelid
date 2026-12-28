@@ -17,7 +17,7 @@
     "@nestjs/platform-express": "^10.4.15",
     "@nestjs/platform-ws": "^10.4.15",
     "@nestjs/serve-static": "^4.0.2",
-    "@nestjs/swagger": "^7.4.2",
+    "@nestjs/swagger": "^12.2.0",
     "@nestjs/websockets": "^10.4.15",
     "express": "^4.21.2",
     "ioredis": "^5.4.1",
